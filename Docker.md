@@ -3,3 +3,10 @@
 ![](https://github.com/Sudhipth/7377212715_DEVOPS_ASSIGNMENT_2/blob/main/Screenshot%202024-04-03%20002749.png)
 ## ii) Create a Dockerfile in the same directory
 ![](https://github.com/Sudhipth/7377212715_DEVOPS_ASSIGNMENT_2/blob/main/Screenshot%202024-04-03%20003452.png)
+## iii) Use " docker build -t img-name . " command to convert you app into an image.
+
+## iv) Use " docker run img-name " to run your app and convert that into a Container.
+
+## v) You can also view your container from DOCKER DESKTOP.
+
+## vi) Run your container from DOCKER DESKTOP.
