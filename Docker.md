@@ -8,3 +8,4 @@
 ## iv) You can also view your container from DOCKER DESKTOP.
 ![](https://github.com/Sudhipth/7377212715_DEVOPS_ASSIGNMENT_2/blob/main/Screenshot%202024-04-03%20100050.png)
 ## v) Run your container from DOCKER DESKTOP.
+![](https://github.com/Sudhipth/7377212715_DEVOPS_ASSIGNMENT_2/blob/main/Screenshot%202024-04-03%20100104.png)
