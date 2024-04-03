@@ -6,5 +6,5 @@
 ## iii) Use " docker build -t img-name . " command to convert you app into an image.
 ![](https://github.com/Sudhipth/7377212715_DEVOPS_ASSIGNMENT_2/blob/main/Screenshot%202024-04-03%20100015.png)
 ## iv) You can also view your container from DOCKER DESKTOP.
-
+![](https://github.com/Sudhipth/7377212715_DEVOPS_ASSIGNMENT_2/blob/main/Screenshot%202024-04-03%20100050.png)
 ## v) Run your container from DOCKER DESKTOP.
